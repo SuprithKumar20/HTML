@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .box {
+      width: 300px;
+      height: 300px;
+      margin: 50px auto;
+      background-color: red;
+      transition:background-color 5s,transform 5s;
+    }
+    .box:hover{
+      background-color: blue;
+      /* transform: translateX(100px); */
+      /* transform: translateY(100px); */
+      /* transform: rotate(360deg); */
+      transform: rotateY(180deg);
+      /* transform: scale(1.4); */
+      /* transform: scaleX(1.4); */
+    }
+
+
+    .box2{
+      height: 300px;
+      width: 300px;
+      background-image: url('https://e1.pxfuel.com/desktop-wallpaper/402/943/desktop-wallpaper-d-boss-yajamana-by-quitereality-yajamana.jpg');
+      background-position: center;
+      background-size: cover;
+      margin: 40px auto;
+      transition: background-image 3s,transform 5s;
+    }
+    .box2:hover{
+      background-image: url('https://tse2.mm.bing.net/th/id/OIF.9Gy0fJA7vSNL2GCO5zZyOg?rs=1&pid=ImgDetMain&o=7&rm=3');
+        /* transform: translateX(-100px); */
+        /* transform: translateY(-100px); */
+        /* transform: rotate(360deg); */
+          /* transform: rotateY(180deg); */
+           /* transform: scaleX(1.9); */
+    }
+  </style>
+</head>
+<body>
+  <div class="box"></div>
+
+  <div class="box2"></div>
+</body>
+</html>

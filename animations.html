@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .box {
+      width: 100px;
+      height: 100px;
+      background-color: red;
+      position: relative;
+      animation: move 10s ;
+      border-radius: 50%;
+    }
+    @keyframes move{
+      0%{background-color: rosybrown;top: 0px;left: 0px;}
+      25%{background-color: lightcoral;top: 0px;left: 700px;}
+      50%{background-color: lightpink;top: 500px;left: 700px;}
+      75%{background-color: lightblue;top: 500px;left: 0px;}
+      100%{background-color: lightgreen;top: 0px;left: 0px;}
+    }
+       .box2 {
+      width: 100px;
+      height: 100px;
+      background-color: blue;
+      position: relative;
+      animation: move 10s ;
+      border-radius: 50%;
+      animation-direction:reverse;
+    }
+    img{
+      width: 300px;
+      height: 300px;
+     animation: imageanimation 5s ;
+     position: relative;
+     border-radius: 50%;
+    }
+    @keyframes imageanimation
+{
+  0%{transform: rotate(30deg);top: 0px;left: 0px;}
+  25%{transform: rotate(60deg);top: 0px;left: 700px;}
+  50%{transform: rotate(90deg);top: 500px;left: 700px;}
+  75%{transform: rotate(120deg);top: 500px;left: 0px;}
+  100%{transform: rotate(150deg);top: 0px;left: 0px;}
+}   
+
+    </style>
+</head>
+<body>
+  <div class="box"></div>
+    <div class="box2"></div>
+    <img src="cars.jpg" >
+    <div class="box2"><h1>Welcome to css class</h1></div>
+</body>
+</html>

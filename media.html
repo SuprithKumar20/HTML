@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    header{
+      background-color: #333;
+      color: white;
+      padding: 10px;
+      text-align: center;
+    }
+    nav{
+      display: flex;
+      justify-content: center;
+      background-color: #f4e5e5;
+    }
+    nav a{
+      color: black;
+      text-decoration: none;
+      padding: 14px 20px;
+      display: block;
+    }
+
+    .card{
+      background-color: #f4e5e5;
+      padding: 20px;
+      margin: 20px;
+      border-radius: 5px;
+      height: 200px;
+      width: 200px;
+      box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    }
+    .parent{
+      display: flex;
+      flex-wrap: nowrap;
+      justify-content: center;
+    }
+    @media(max-width: 600px){
+    nav{
+      flex-direction: column;
+    }
+    .parent{
+      flex-wrap: wrap;
+
+    }
+    .card{
+      width: 100%;
+      font-family: cursive;
+      font-size: 14px;
+    }
+  }
+    @media(min-width: 601px) and (max-width: 768px){
+    .parent{
+      flex-wrap: wrap;
+    }
+    .card{
+      width: 100%;
+      font-family: monospace;
+      font-size: 24px;
+    }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Responsive Navigation Bar</h1>
+  </header>
+<nav>
+  <a href="#">Home</a>
+  <a href="#">About</a>
+  <a href="#">Services</a>
+  <a href="#">Contact</a>
+  <a href="#">Blog</a>
+
+</nav>
+<main>
+  <div class="parent">
+    <div class="card">
+      <h2>Card 1</h2>
+      <p>This is the content of card 1.</p>
+    </div>
+      <div class="card">
+      <h2>Card 1</h2>
+      <p>This is the content of card 1.</p>
+    </div>
+      <div class="card">
+      <h2>Card 1</h2>
+      <p>This is the content of card 1.</p>
+    </div>
+      <div class="card">
+      <h2>Card 1</h2>
+      <p>This is the content of card 1.</p>
+    </div>
+      <div class="card">
+      <h2>Card 1</h2>
+      <p>This is the content of card 1.</p>
+    </div>
+      <div class="card">
+      <h2>Card 1</h2>
+      <p>This is the content of card 1.</p>
+    </div>
+      <div class="card">
+      <h2>Card 1</h2>
+      <p>This is the content of card 1.</p>
+    </div>
+  </div>
+</main>
+</body>
+</html>

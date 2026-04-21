@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Clock</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:sans-serif;
+}
+
+/* CENTER */
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#111;
+}
+
+/* CLOCK */
+.clock{
+    width:260px;
+    height:260px;
+    border:8px solid white;
+    border-radius:50%;
+    position:relative;
+    box-shadow:0 0 20px rgba(255,255,255,0.3);
+    transition:0.4s;
+}
+
+/* HOVER EFFECT */
+.clock:hover{
+    transform:scale(1.1) rotate(2deg);
+}
+
+/* CENTER DOT */
+.clock::before{
+    content:"";
+    width:12px;
+    height:12px;
+    background:white;
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    border-radius:50%;
+}
+
+/* NUMBERS */
+.number{
+    position:absolute;
+    color:white;
+    font-size:18px;
+    font-weight:bold;
+    transform:translate(-50%, -50%);
+}
+
+/* POSITION NUMBERS */
+.n12{ top:10px; left:50%; }
+.n3{ top:50%; right:10px; transform:translate(0,-50%); }
+.n6{ bottom:10px; left:50%; }
+.n9{ top:50%; left:10px; transform:translate(0,-50%); }
+
+/* HAND BASE */
+.hand{
+    position:absolute;
+    bottom:50%;
+    left:50%;
+    transform-origin:bottom;
+    transform:translateX(-50%);
+}
+
+/* HOUR HAND */
+.hour{
+    width:6px;
+    height:60px;
+    background:white;
+    animation:hourMove 43200s linear infinite;
+}
+
+/* MINUTE HAND */
+.minute{
+    width:4px;
+    height:80px;
+    background:#ccc;
+    animation:minuteMove 3600s linear infinite;
+}
+
+/* SECOND HAND */
+.second{
+    width:2px;
+    height:100px;
+    background:red;
+    animation:secondMove 60s linear infinite;
+}
+
+/* ANIMATIONS */
+@keyframes secondMove{
+    from{ transform:translateX(-50%) rotate(0deg); }
+    to{ transform:translateX(-50%) rotate(360deg); }
+}
+
+@keyframes minuteMove{
+    from{ transform:translateX(-50%) rotate(0deg); }
+    to{ transform:translateX(-50%) rotate(360deg); }
+}
+
+@keyframes hourMove{
+    from{ transform:translateX(-50%) rotate(0deg); }
+    to{ transform:translateX(-50%) rotate(360deg); }
+}
+
+/* RESPONSIVE */
+@media(max-width:500px){
+    .clock{
+        width:180px;
+        height:180px;
+    }
+    .number{
+        font-size:14px;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<div class="clock">
+
+    <!-- NUMBERS -->
+    <div class="number n12">12</div>
+    <div class="number n3">3</div>
+    <div class="number n6">6</div>
+    <div class="number n9">9</div>
+
+    <!-- HANDS -->
+    <div class="hand hour"></div>
+    <div class="hand minute"></div>
+    <div class="hand second"></div>
+
+</div>
+
+</body>
+</html>

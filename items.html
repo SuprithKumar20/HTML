@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atlantic</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#f5f7fb;
+}
+
+/* Header */
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    background:white;
+    box-shadow:0 2px 5px rgba(0,0,0,0.05);
+}
+
+.logo{
+    font-weight:bold;
+    font-size:20px;
+}
+.logo span{
+    color:#2563eb;
+}
+
+nav a{
+    margin:0 10px;
+    text-decoration:none;
+    color:#333;
+}
+
+.buttons button{
+    margin-left:10px;
+    padding:8px 15px;
+    border-radius:6px;
+    border:1px solid #ccc;
+    cursor:pointer;
+}
+
+.signup{
+    background:#2563eb;
+    color:white;
+    border:none;
+}
+
+/* Hero section */
+.hero{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h1{
+    font-size:36px;
+}
+
+.hero p{
+    color:#666;
+}
+
+.hero button{
+    padding:12px 20px;
+    margin:10px;
+    border-radius:8px;
+    border:none;
+    cursor:pointer;
+}
+
+.shop{
+    background:#2563eb;
+    color:white;
+}
+
+.cart{
+    border:1px solid #ccc;
+    background:white;
+}
+
+/* Products */
+.section{
+    padding:40px;
+}
+
+.products{
+    display:flex;
+    gap:20px;
+}
+
+.card{
+    background:white;
+    border-radius:10px;
+    padding:15px;
+    width:23%;
+    box-shadow:0 2px 5px rgba(0,0,0,0.05);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:contain;
+}
+
+.price{
+    font-weight:bold;
+    margin-top:5px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Atlantic<span>.IN</span></div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Shop</a>
+        <a href="#">Cart</a>
+    </nav>
+    <div class="buttons">
+        <button>Log in</button>
+        <button class="signup">Sign up</button>
+    </div>
+</header>
+
+<section class="hero">
+    <h4>SPRING COLLECTION</h4>
+    <h1>Let's Get Ready </h1>
+    <p>Browse electronics, jewelry, and apparel from a live catalog</p>
+    <button class="shop">Shop now</button>
+    <button class="cart">View cart</button>
+</section>
+
+<section class="section">
+    <h2>Featured picks</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.4hNo6lhh4OnRzLOUJcpGtAHaE8?rs=1&pid=ImgDetMain&o=7&rm=3">
+            <p>Backpack</p>
+            <div class="price">$109.95</div>
+        </div>
+
+        <div class="card">
+            <img src="https://tse2.mm.bing.net/th/id/OIP._khIQIoiaPewcutbkVXo8AHaHa?rs=1&pid=ImgDetMain&o=7&rm=3">
+            <p>Mens Casual Premium T-Shirts</p>
+            <div class="price">$22.30</div>
+        </div>
+
+        <div class="card">
+            <img src="http://fabrilife.com/products/6383785ce4773-square.jpg">
+            <p>Mens Cotton Jacket</p>
+            <div class="price">$55.99</div>
+        </div>
+
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.bDb2qB-w0ZE7pQgpoKsodwHaJ6?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3">
+            <p>Mens Casual Slim Fit</p>
+            <div class="price">$15.99</div>
+        </div>
+
+    </div>
+    <div class="products">
+
+        <div class="card">
+            <img src="https://ebd0f88f40911c035bcf-59f4250674100f45d996000dfe5f23be.ssl.cf5.rackcdn.com/products/zoom/sterling-silver-naga-dragon-bracelet/b-s53549b-1.jpg">
+            <p>Mens Dragon Bracelet</p>
+            <div class="price">$109.95</div>
+        </div>
+
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.HmK15Fb27FwxWlaDXa4OVQHaHa?w=176&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3">
+            <p>Platinum Rings </p>
+            <div class="price">$22.30</div>
+        </div>
+
+        <div class="card">
+            <img src="data:image/webp;base64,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">
+            <p>for Princess</p>
+            <div class="price">$55.99</div>
+        </div>
+
+        <div class="card">
+            <img src="https://img.drz.lazcdn.com/static/bd/p/5a92daa3a1a23313a0df8d8deb461994.jpg_720x720q80.jpg">
+            <p>copper finger ring</p>
+            <div class="price">$15.99</div>
+        </div>
+
+    </div>
+</section>
+<footer style="padding: 40px; font-family: sans-serif; color: #555; background: #fff; border-top: 1px solid #eee;">
+  <div style="display: flex; justify-content: space-between; align-items: flex-start; max-width: 1200px; margin: 0 auto;">
+    
+    <div style="flex: 1;">
+      <h2 style="font-size: 1.1rem; color: #000; margin: 0 0 10px 0;">
+        NorthCommerce &mdash; demo storefront 
+      </h2>
+      <address style="font-style: normal; line-height: 1.5; font-size: 0.9rem; color: #777;">
+        NorthCommerce Demo HQ<br>
+        742 Evergreen Terrace<br>
+        Springfield, ST 62704<br>
+        United States
+      </address>
+    </div>
+
+    <div style="text-align: right;">
+      <span style="display: block; font-size: 0.75rem; font-weight: bold; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 10px; color: #333;">
+        Follow Us
+      </span>
+      <div style="display: flex; gap: 8px; justify-content: flex-end;">
+        <a href="#" style="width: 32px; height: 32px; background: #f0f2f5; border-radius: 8px; display: flex; align-items: center; justify-content: center; text-decoration: none; color: #333;">f</a>
+        <a href="#" style="width: 32px; height: 32px; background: #f0f2f5; border-radius: 8px; display: flex; align-items: center; justify-content: center; text-decoration: none; color: #333;">X</a>
+        <a href="#" style="width: 32px; height: 32px; background: #a5a5a5; border-radius: 8px; display: flex; align-items: center; justify-content: center; text-decoration: none; color: #333;">ig</a>
+        <a href="#" style="width: 32px; height: 32px; background: #f0f2f5; border-radius: 8px; display: flex; align-items: center; justify-content: center; text-decoration: none; color: #333;">in</a>
+      </div>
+    </div>
+  </div>
+
+  <div style="margin-top: 30px; border-top: 1px solid #f0f0f0; padding-top: 20px;">
+    <nav style="display: flex; gap: 20px; font-size: 0.9rem;">
+      <a href="#" style="color: #2563eb; text-decoration: none;">About & legal</a>
+      <a href="#" style="color: #2563eb; text-decoration: none;">Shop</a>
+      <a href="#" style="color: #2563eb; text-decoration: none;">Cart</a>
+      <a href="#" style="color: #2563eb; text-decoration: none;">API: Fake Store</a>
+    </nav>
+    
+    <p style="margin-top: 20px; font-size: 0.8rem; color: #888;">
+      Payments and Google sign-in use demo flows unless you add API keys in 
+      <code style="background: #f4f4f4; padding: 2px 4px; border-radius: 4px;">.env</code>.
+    </p>
+  </div>
+</footer>
+</body>
+</html>

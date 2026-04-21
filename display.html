@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/js/all.min.js" integrity="sha512-6BTOlkauINO65nLhXhthZMtepgJSghyimIalb+crKRPhvhmsCdnIuGcVbR5/aQY2A+260iC1OPy1oCdB6pSSwQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .navbar{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: black;
+            padding: 10px;
+        }
+        .logo{
+            color: white;
+            font-size: 32px;
+            font-weight: bold;
+        }
+        .menu{
+            display: flex;
+            gap: 20px;
+        }
+        .menu a{
+            color: white;
+            text-decoration: none;
+            font-size: 27px;
+            font-family: monospace;
+        }
+        .menu a:hover{
+            color: yellow;
+        }
+        nav{
+            height: 50px;
+            width: 100%;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            padding: 5px;
+            background-color: bisque;
+        }
+        nav a{
+            color: black;
+            text-decoration: none;
+            font-size: 25px;
+            font-weight: 300;
+            font-family: cursive;
+        }
+        nav a:hover{
+            text-decoration: underline solid brown;
+            color: brown;
+        }
+        .sidenav{
+            height: 100vh;
+            width: 300px;
+            background-color: skyblue;
+            padding: 10px;
+        }
+        #menu{
+            padding: 10px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 50px;
+        }
+        #menu a{
+            text-decoration: none;
+            font-size: 26px;
+            color: rgb(102, 89, 71);
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+           display: block;
+           width: 100%;
+        }
+        #menu a:hover{
+            background-color: white;
+            color: black;
+        }
+        .icons{
+            margin-top: 20px;
+            display: flex;
+            justify-content: space-evenly;
+        }
+        .icon1{
+            height: 40px;
+            width: 40px;
+        color: green;
+        }
+         .icon2{
+            height: 40px;
+            width: 40px;
+            color: blue;
+        }
+         .icon3{
+            height: 40px;
+            width: 40px;
+        color: black;
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <div class="logo">
+            Webpage
+        </div>
+        <div class="menu">
+            <a href="#">Home</a>
+               <a href="#">About</a>
+                  <a href="#">Services</a>
+                     <a href="#">Contact</a>
+                      
+        </div>
+    </div>
+    <nav>
+           <a href="#">Home</a>
+               <a href="#">About</a>
+                  <a href="#">Services</a>
+                     <a href="#">Contact</a>
+                        <a href="#">Feedback</a>
+    </nav>
+    <div class="sidenav">
+        <div id="menu">
+            <a href="#">Home</a>
+               <a href="#">About</a>
+                  <a href="#">Services</a>
+                     <a href="#">Contact</a>
+                        <a href="#">Feedback</a>
+        </div>
+        <div class="icons">
+            <i class="fa-brands fa-whatsapp icon1"></i>
+<i class="fa-brands fa-facebook-f icon2"></i>
+<i class="fa-brands fa-x-twitter icon3"></i>
+        </div>
+    </div>
+    </body>
+    </html>
+    

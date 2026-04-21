@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Landing Page</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            overflow-x: hidden;
+        }
+
+        header {
+            height: 70px;
+            width: 100%;
+            background-color: rgb(11, 49, 120);
+            text-align: center;
+            color: white;
+            box-shadow: 0px 0px 2px black;
+            padding: 5px;
+            font-size: 20px;
+        }
+
+        nav {
+            height: 50px;
+            width: 100%;
+            background-color: rgb(184, 184, 242);
+            text-align: center;
+            padding-top: 10px;
+        }
+
+        nav a {
+            margin: 40px;
+            font-size: 20px;
+            color: white;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            text-decoration: underline rgb(184, 93, 93);
+            color: rgb(0, 29, 253);
+        }
+
+        section {
+            height: 100vh;
+            padding-top: 80px;
+            text-align: center;
+        }
+
+        /* HOME */
+        #home {
+            background: url('car.jpg') no-repeat center/cover;
+        }
+
+        .content h1 {
+            padding: 20px;
+            font-size: 60px;
+            color: bisque;
+            text-shadow: 0px 0px 7px black;
+        }
+
+        .content p {
+            padding: 20px;
+            font-size: 30px;
+            color: rgb(234, 255, 0);
+            text-shadow: 0px 0px 7px black;
+        }
+
+        .content button {
+            height: 60px;
+            width: 180px;
+            border-radius: 20px;
+            border: none;
+            background-color: rgb(172, 175, 215);
+            font-size: larger;
+        }
+
+        .content button:hover {
+            background-color: white;
+        }
+
+        /* ABOUT */
+        #about {
+            background-image: url('https://th.bing.com/th/id/OIP.8soUfojrYZvIBLkjJbPBFQHaEK?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3');
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+        }
+
+        #about p {
+            width: 600px;
+            overflow: hidden;
+            border: 200px;
+            text-align: left;
+            font-size: 22px;
+            padding: 20px;
+            color: azure;
+            padding-left: 400px;
+        }
+
+        #about h1 {
+            width: 600px;
+            overflow: hidden;
+            border: 200px;
+            text-align: left;
+            font-size: 22px;
+            padding: 20px;
+            color: azure;
+            padding-left: 400px;
+        }
+
+        /* SERVICES */
+        #services {
+            background-color: rgb(200, 230, 250);
+            background: url('bg3.jpg') no-repeat center/cover;
+        }
+
+        .services-box {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 30px;
+        }
+
+        .services-box:hover {
+            box-shadow: 0px 0px 10px black;
+        }
+
+        .service {
+            background: white;
+            padding: 20px;
+            width: 25%;
+            border-radius: 10px;
+            box-shadow: 0px 0px 5px gray;
+        }
+
+        #services h1 {
+            color: rgb(252, 2, 2);
+        }
+
+        /* CONTACT */
+        #contact {
+            background: url('bg2.jpg') no-repeat center/cover;
+            background-color: rgb(71, 25, 82);
+        }
+
+        form input,
+        form textarea {
+            width: 300px;
+            margin: 10px;
+            padding: 10px;
+        }
+
+        form textarea:hover {
+            box-shadow: 0px 0px 5px black;
+        }
+
+        form input:hover {
+            box-shadow: 0px 0px 5px black;
+        }
+
+        form button {
+            padding: 10px 20px;
+        }
+
+        #feedback {
+            background: url('https://tse3.mm.bing.net/th/id/OIP.9AtymtATK1BUrbMDti9oPAHaEK?rs=1&pid=ImgDetMain&o=7&rm=3') no-repeat center/cover;
+        }
+
+        #feedback textarea {
+            width: 400px;
+            height: 100px;
+            margin-top: 20px;
+        }
+
+        #feedback textarea:focus-within {
+            box-shadow: 0px 0px 5px black;
+        }
+
+        footer {
+            height: 60px;
+            width: 100%;
+            text-align: center;
+            padding: 10px;
+            background-color: rgb(11, 49, 120);
+        }
+
+        footer h3 {
+            color: white;
+        }
+
+        footer a {
+            color: rgb(242, 196, 136);
+            margin: 10px;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Product Landing Page</h1>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact Us</a>
+        <a href="#services">Services</a>
+        <a href="#feedback">Feedback</a>
+    </nav>
+
+    
+    <section id="home">
+        <div class="content">
+            <h1>Innovate Your Life with Smart Tech</h1>
+            <p>Explore our latest range of innovative gadgets and devices.</p>
+            <button>Discover More</button>
+        </div>
+    </section>
+
+    
+    <section id="about">
+        <h1>About Us</h1>
+
+        <p>
+            At <b>SmartTech</b>, we believe technology should not just exist — it should inspire, simplify, and
+            transform lives.
+            We are a forward-thinking innovation hub dedicated to designing cutting-edge gadgets that seamlessly
+            integrate into your daily routine.
+        </p>
+
+
+
+        <p>
+            <b>Our Mission:</b> To empower people through intelligent technology that enhances productivity, comfort,
+            and lifestyle.
+        </p>
+
+
+        <p>
+            <b>Why Choose Us?</b><br>
+            ✔ Innovative & user-friendly products<br>
+            ✔ High quality and reliability<br>
+
+        </p>
+
+
+
+    </section>
+
+    
+    <section id="services">
+        <h1>Our Services</h1>
+        <div class="services-box">
+            <div class="service">
+                <h2>Smart Gadgets</h2>
+                <p>Latest and trending smart devices for daily use.</p>
+            </div>
+
+            <div class="service">
+                <h2>24/7 Support</h2>
+                <p>We provide round-the-clock customer support.</p>
+            </div>
+
+            <div class="service">
+                <h2>Fast Delivery</h2>
+                <p>Quick and reliable delivery services worldwide.</p>
+            </div>
+        </div>
+    </section>
+
+ 
+    <section id="contact">
+
+        <form>
+            <input type="text" placeholder="Your Name"><br>
+            <input type="email" placeholder="Your Email"><br>
+            <textarea placeholder="Your Message"></textarea><br>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    
+    <section id="feedback">
+        <h1>Feedback</h1>
+        <p>We value your feedback!</p>
+        <textarea placeholder="Write your feedback here..."></textarea><br>
+        <button>Submit Feedback</button>
+    </section>
+
+    <footer>
+        <a href="#">Facebook</a>
+        <a href="#">Instagram</a>
+        <a href="#">Twitter</a>
+        <h3>&copy; Copyright 2026</h3>
+    </footer>
+
+</body>
+
+</html>
